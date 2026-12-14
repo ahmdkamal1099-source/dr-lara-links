@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>د. لارا | روابط قنوات طب الأسنان ودورة SDALE</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'Inter', 'sans-serif'],
+            latin: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            tealbrand: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              500: '#14b8a6',
+              600: '#0d9488',
+              700: '#0f766e',
+              900: '#134e4a',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Cairo', 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .link-card {
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .link-card:hover {
+      transform: translateY(-2px);
+    }
+    .link-card:active {
+      transform: scale(0.985);
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .avatar-float {
+      animation: floatSlow 4s ease-in-out infinite;
+    }
+    .toast-enter {
+      animation: toastSlideUp 0.25s ease-out forwards;
+    }
+    @keyframes toastSlideUp {
+      from { opacity: 0; transform: translate(-50%, 16px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-teal-50 via-white to-cyan-50 dark:from-slate-950 dark:via-slate-900 dark:to-teal-950 text-slate-800 dark:text-slate-100 transition-colors duration-300 flex flex-col items-center justify-center px-4 py-8 sm:py-12">
+
+  <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
+    <div class="absolute -top-24 -right-24 w-72 h-72 bg-teal-300/25 dark:bg-teal-600/15 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-cyan-300/25 dark:bg-cyan-700/15 rounded-full blur-3xl"></div>
+  </div>
+
+  <main class="w-full max-w-md mx-auto relative">
+    <div class="flex items-center justify-between mb-4 px-1">
+      <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-white/80 dark:bg-slate-800/80 border border-teal-200/70 dark:border-teal-800/60 text-teal-700 dark:text-teal-300 shadow-sm backdrop-blur-sm">
+        <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></span>
+        متاح على تيليجرام
+      </span>
+
+      <button id="themeToggle" type="button" aria-label="تبديل المظهر" class="p-2.5 rounded-full bg-white/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:text-teal-600 dark:hover:text-teal-400 shadow-sm backdrop-blur-sm transition-colors">
+        <svg id="sunIcon" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg id="moonIcon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+
+    <section class="bg-white/85 dark:bg-slate-900/85 backdrop-blur-xl rounded-3xl border border-white/80 dark:border-slate-800 shadow-xl shadow-teal-900/5 dark:shadow-black/40 p-6 sm:p-7">
+      <header class="flex flex-col items-center text-center mb-7">
+        <div class="avatar-float w-20 h-20 rounded-2xl bg-gradient-to-tr from-teal-600 to-cyan-500 p-0.5 shadow-lg shadow-teal-500/25 mb-4">
+          <div class="w-full h-full rounded-[14px] bg-white dark:bg-slate-900 flex items-center justify-center">
+            <svg class="w-11 h-11 text-teal-600 dark:text-teal-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 3C4.8 3 3 4.9 3 7.5c0 2.1.7 3.7 1.3 5.2.6 1.5 1.1 3.3 1.4 5.5.2 1.4 1.1 2.8 2.3 2.8 1 0 1.6-.9 2-2.2.4-1.3.9-2.8 2-2.8s1.6 1.5 2 2.8c.4 1.3 1 2.2 2 2.2 1.2 0 2.1-1.4 2.3-2.8.3-2.2.8-4 1.4-5.5.6-1.5 1.3-3.1 1.3-5.2C21 4.9 19.2 3 17 3c-1.5 0-2.6.7-3.6 1.2-.5.3-1 .5-1.4.5s-.9-.2-1.4-.5C9.6 3.7 8.5 3 7 3z"/>
+              <path d="M9.5 8.5c.8.6 1.6.9 2.5.9s1.7-.3 2.5-.9" class="opacity-70"/>
+            </svg>
+          </div>
+        </div>
+
+        <h1 class="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+          د. لارا <span class="text-teal-600 dark:text-teal-400 font-latin text-xl font-bold">| Dr. Lara</span>
+        </h1>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed max-w-xs">
+          شروحات طب الأسنان والتحضير لاختبار الهيئة السعودية لمساعدي أطباء الأسنان
+        </p>
+      </header>
+
+      <div class="space-y-3.5" id="linksList">
+        <a href="https://t.me/dent_lora271" target="_blank" rel="noopener noreferrer" class="link-card group block w-full rounded-2xl bg-slate-50/90 hover:bg-teal-50/90 dark:bg-slate-800/70 dark:hover:bg-slate-800 border border-slate-200/80 hover:border-teal-400 dark:border-slate-700/80 dark:hover:border-teal-500 p-4 shadow-sm">
+          <div class="flex items-start gap-3.5">
+            <div class="shrink-0 w-11 h-11 rounded-xl bg-teal-100 dark:bg-teal-900/60 text-teal-700 dark:text-teal-300 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-md bg-teal-600/10 text-teal-700 dark:text-teal-300">قناة تيليجرام</span>
+                <button type="button" data-copy="https://t.me/dent_lora271" aria-label="نسخ رابط القناة" class="copy-btn p-1.5 rounded-lg text-slate-400 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-white dark:hover:bg-slate-700 transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                </button>
+              </div>
+              <h2 class="mt-1 text-base font-bold text-slate-900 dark:text-white group-hover:text-teal-700 dark:group-hover:text-teal-300 transition-colors">قناة طلاب طب الأسنان والشروحات التجريبية</h2>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">شروحات مبسطة ومحتوى تعليمي لطلاب طب الأسنان</p>
+            </div>
+            <div class="shrink-0 self-center text-slate-400 group-hover:text-teal-600 dark:group-hover:text-teal-400 group-hover:-translate-x-1 transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://t.me/dr_lara_SDALE_Course" target="_blank" rel="noopener noreferrer" class="link-card group block w-full rounded-2xl bg-slate-50/90 hover:bg-cyan-50/90 dark:bg-slate-800/70 dark:hover:bg-slate-800 border border-slate-200/80 hover:border-cyan-400 dark:border-slate-700/80 dark:hover:border-cyan-500 p-4 shadow-sm">
+          <div class="flex items-start gap-3.5">
+            <div class="shrink-0 w-11 h-11 rounded-xl bg-cyan-100 dark:bg-cyan-900/60 text-cyan-700 dark:text-cyan-300 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-md bg-cyan-600/10 text-cyan-700 dark:text-cyan-300 font-latin">SDALE • Dental Assistant</span>
+                <button type="button" data-copy="https://t.me/dr_lara_SDALE_Course" aria-label="نسخ رابط دورة الهيئة" class="copy-btn p-1.5 rounded-lg text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-white dark:hover:bg-slate-700 transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                </button>
+              </div>
+              <h2 class="mt-1 text-base font-bold text-slate-900 dark:text-white group-hover:text-cyan-700 dark:group-hover:text-cyan-300 transition-colors">الشرح التجريبي لدورة اختبار الهيئة السعودية</h2>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">لمساعدي أطباء الأسنان (Dental Assistant) — انضم لقناة الشرح التجريبي</p>
+            </div>
+            <div class="shrink-0 self-center text-slate-400 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 group-hover:-translate-x-1 transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://t.me/Dent_lora" target="_blank" rel="noopener noreferrer" class="link-card group block w-full rounded-2xl bg-gradient-to-l from-teal-600 to-cyan-600 hover:from-teal-500 hover:to-cyan-500 text-white p-4 shadow-md shadow-teal-600/20">
+          <div class="flex items-start gap-3.5">
+            <div class="shrink-0 w-11 h-11 rounded-xl bg-white/20 backdrop-blur-sm text-white flex items-center justify-center group-hover:scale-105 transition-transform">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-md bg-white/20 text-white">تواصل مباشر</span>
+                <button type="button" data-copy="https://t.me/Dent_lora" aria-label="نسخ رابط التواصل الشخصي" class="copy-btn p-1.5 rounded-lg text-white/75 hover:text-white hover:bg-white/20 transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                </button>
+              </div>
+              <h2 class="mt-1 text-base font-bold text-white">التواصل الشخصي مع الدكتورة</h2>
+              <p class="mt-0.5 text-xs text-teal-50/90 leading-relaxed">للاستفسارات والاشتراك في الدورات عبر تيليجرام مباشرة</p>
+            </div>
+            <div class="shrink-0 self-center text-white/80 group-hover:text-white group-hover:-translate-x-1 transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <footer class="mt-7 pt-5 border-t border-slate-200/70 dark:border-slate-800 flex flex-col items-center gap-3">
+        <button id="sharePageBtn" type="button" class="inline-flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-teal-600 dark:hover:text-teal-400 transition-colors px-4 py-2 rounded-xl hover:bg-slate-100/80 dark:hover:bg-slate-800/80">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/></svg>
+          مشاركة صفحة الروابط
+        </button>
+      </footer>
+    </section>
+  </main>
+
+  <div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-bold px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2">
+    <svg class="w-4 h-4 text-teal-400 dark:text-teal-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+    <span id="toastText">تم نسخ الرابط بنجاح</span>
+  </div>
+
+  <script>
+    (function () {
+      const htmlEl = document.documentElement;
+      const themeToggle = document.getElementById('themeToggle');
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toastText');
+      const sharePageBtn = document.getElementById('sharePageBtn');
+      let toastTimer = null;
+
+      try {
+        const savedTheme = localStorage.getItem('dr_lara_theme');
+        if (savedTheme === 'dark') htmlEl.classList.add('dark');
+      } catch (e) {}
+
+      themeToggle.addEventListener('click', function () {
+        const isDark = htmlEl.classList.toggle('dark');
+        try { localStorage.setItem('dr_lara_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      });
+
+      function showToast(message) {
+        toastText.textContent = message;
+        toast.classList.remove('hidden');
+        toast.classList.add('toast-enter');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.add('hidden');
+          toast.classList.remove('toast-enter');
+        }, 2200);
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('تم نسخ الرابط بنجاح');
+        } catch (e) {
+          showToast('تعذر نسخ الرابط');
+        }
+        document.body.removeChild(ta);
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast('تم نسخ الرابط بنجاح');
+          }).catch(function () {
+            fallbackCopy(text);
+          });
+        } else {
+          fallbackCopy(text);
+        }
+      }
+
+      document.querySelectorAll('.copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          const url = btn.getAttribute('data-copy');
+          if (url) copyText(url);
+        });
+      });
+
+      sharePageBtn.addEventListener('click', function () {
+        const shareData = {
+          title: 'د. لارا | روابط قنوات طب الأسنان ودورة SDALE',
+          text: 'روابط قنوات د. لارا لطلاب طب الأسنان ودورة اختبار الهيئة السعودية (SDALE)',
+          url: window.location.href
+        };
+        if (navigator.share) {
+          navigator.share(shareData).catch(function () {});
+        } else {
+          copyText(window.location.href);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
